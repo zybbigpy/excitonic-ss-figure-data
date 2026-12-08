@@ -1,0 +1,64 @@
+{
+ "parameters": {
+  "lbd": 1.5,
+  "nu": 0.79,
+  "exchange_backend": "fft",
+  "npw": 37,
+  "gate_geometry": "factorized",
+  "pair_qy": 0.0,
+  "pair_split": 0.5,
+  "exchange_quadrature": "hex_cell",
+  "gate_a0": 400.0,
+  "pair_qx": 0.0,
+  "quadrature_order": 6,
+  "bilayer": true,
+  "distance_a": 0.365,
+  "rs": 20.0,
+  "mesh": 60,
+  "exchange_zero": false,
+  "mass_h_over_e": 0.5
+ },
+ "source": "fk_symmetric_c3_m60",
+ "mesh": 60,
+ "state_sha256": "d9c7964545326ac0b98ed7729be559e3c6afd1c60fc6009f0ca40e71f7264d78",
+ "energy_Ry_per_pair": -0.15196160548199228,
+ "mu_e_Ry": -0.13865313542251922,
+ "active_counts": {
+  "37": 3598,
+  "48": 2
+ },
+ "band": "lowest electron (lambda-jellium) band; partially occupied (metal)",
+ "band0_range_mRy": [
+  -44.8693801863875,
+  96.85651878290402
+ ],
+ "direct_gap_band0_band1_mRy": 13.685021466678437,
+ "band0_berry_flux_total_over_2pi_stride1_triangles": 1.766974823035287e-17,
+ "chern_stride": {
+  "1": [
+   8.834874115176436e-18,
+   0.2198976652890039
+  ],
+  "2": [
+   -4.417437057588218e-17,
+   0.4981790196051568
+  ],
+  "3": [
+   -0.0,
+   0.6590313726931982
+  ]
+ },
+ "max_abs_triangle_flux_rad": 0.1099497066487598,
+ "min_link_modulus": 0.9358959186703438,
+ "max_sewing_lost_weight": 1.5543122344752192e-15,
+ "gauge_invariance_max_rad": 5.339966750034231e-16,
+ "c3_max_abs_diff": 1.1226575225009583e-12,
+ "omega_max_abs": 49.76726778243584,
+ "c3_relative": 2.255815061837036e-14,
+ "pe_shift_grid": [
+  0,
+  0
+ ],
+ "orientation_b1xb2": 1.0,
+ "sign_convention": "Omega = curl A, A = i<u|grad u>; Q=0: momenta = physical electron momentum k; units of bvec^-2 (Model units, same as Fermi-surface axes)"
+}

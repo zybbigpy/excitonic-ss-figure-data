@@ -1,0 +1,90 @@
+{
+  "reference": "refs/fk_ref_G37.json",
+  "validation": {
+    "twisted_dense_fft_error": 2.220446049250313e-16,
+    "kinetic_twist_identity_error": 4.213343049967863e-17
+  },
+  "curvatures": [
+    {
+      "q_a": 0.02,
+      "axis": 0,
+      "pair_split": 0.5,
+      "curvature_Ry_per_pair": 0.00046058173344687425,
+      "helicity_Ry": 0.00014660771915180756,
+      "energy_gradient_Ry": 5.40678662258598e-07,
+      "all_converged": true,
+      "cdw_min": 0.496810303644404,
+      "coherence_min": 0.5346678765438586
+    },
+    {
+      "q_a": 0.04,
+      "axis": 0,
+      "pair_split": 0.5,
+      "curvature_Ry_per_pair": 0.0004604480886155615,
+      "helicity_Ry": 0.00014656517868076336,
+      "energy_gradient_Ry": 4.1437529865739897e-07,
+      "all_converged": true,
+      "cdw_min": 0.496810303644404,
+      "coherence_min": 0.5346679870210047
+    },
+    {
+      "q_a": 0.02,
+      "axis": 1,
+      "pair_split": 0.5,
+      "curvature_Ry_per_pair": 0.0004605731211693165,
+      "helicity_Ry": 0.00014660497777871836,
+      "energy_gradient_Ry": -8.697175618577191e-09,
+      "all_converged": true,
+      "cdw_min": 0.496810303644404,
+      "coherence_min": 0.5346681549133262
+    },
+    {
+      "q_a": 0.04,
+      "axis": 1,
+      "pair_split": 0.5,
+      "curvature_Ry_per_pair": 0.00046043943945778265,
+      "helicity_Ry": 0.00014656242556833517,
+      "energy_gradient_Ry": -8.696634037907991e-09,
+      "all_converged": true,
+      "cdw_min": 0.496810303644404,
+      "coherence_min": 0.5346681549133262
+    },
+    {
+      "q_a": 0.02,
+      "axis": 0,
+      "pair_split": 0.6666666666666666,
+      "curvature_Ry_per_pair": 0.0004607991016536417,
+      "helicity_Ry": 0.00014667690960096369,
+      "energy_gradient_Ry": 8.135565290889879e-07,
+      "all_converged": true,
+      "cdw_min": 0.4968049887054975,
+      "coherence_min": 0.5346631852813746
+    }
+  ],
+  "curvature_tensor_Ry_per_pair": [
+    [
+      0.00046058173344687425,
+      -1.925456322160457e-09
+    ],
+    [
+      -1.925456322160457e-09,
+      0.0004605731211693165
+    ]
+  ],
+  "helicity_tensor_Ry": [
+    [
+      0.00014660771915180756,
+      -6.128917827587553e-10
+    ],
+    [
+      -6.128917827587553e-10,
+      0.00014660497777871836
+    ]
+  ],
+  "helicity_eigenvalues_Ry": [
+    0.00014660484699333817,
+    0.00014660784993718776
+  ],
+  "tensor_all_converged": true,
+  "interpretation": "Relaxed even energy curvature at fixed mean layer numbers; mixed-direction twists determine the off-diagonal tensor. Split dependence diagnoses finite representation error."
+}

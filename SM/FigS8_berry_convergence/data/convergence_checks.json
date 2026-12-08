@@ -1,0 +1,106 @@
+{
+  "kernel": "factorized gate D/a=20",
+  "representative": {
+    "dWC_G37": {
+      "N18": 0.38909025398423114,
+      "N30": 0.3965483264007641,
+      "N60": 0.40007275228209904
+    },
+    "dWC_G61": {
+      "N18": 0.3895688889199167,
+      "N30": 0.39701720219426084
+    },
+    "EC": {
+      "G37": {
+        "N18": 1.0716389420611927,
+        "N30": 1.0906474444801473
+      },
+      "G61": {
+        "N18": 1.0770824711779647,
+        "N30": 1.089312144225918
+      }
+    }
+  },
+  "energies_Ry": {
+    "N18G37:K": -0.17241733351725408,
+    "N18G37:dWC": -0.17202824326326985,
+    "N18G37:EC": -0.1713456945751929,
+    "N18G61:K": -0.17241904730290092,
+    "N18G61:EC": -0.17134196483172295,
+    "N18G61:dWC": -0.172029478413981,
+    "N30G37:K": -0.1724769239411244,
+    "N30G37:EC": -0.17138627649664426,
+    "N30G37:dWC": -0.17208037561472364,
+    "N30G61:K": -0.17247862145135404,
+    "N30G61:EC": -0.17138930930712812,
+    "N30G61:dWC": -0.17208160424915978,
+    "N60G37:K": -0.17250315985852002,
+    "N60G37:dWC": -0.17210308710623792
+  },
+  "supercell_mRy": {
+    "factorized": 0.3942829773705969,
+    "exact_control": 0.38376158858993703
+  },
+  "sources": [
+    {
+      "path": "Factorized_kernel_20261127/data/f1_summary.json",
+      "sha256": "9fc0ef8f91f8e6e9c23e565d7972991ac3ff3310d7bf42923f9f4a657781b262"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N18G61_v0.79_K_d83ae85dea0f.json",
+      "sha256": "49e19dec64df06b684a720507617a6c2d7c467df7500725fcc37add06093d816"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N18G61_v0.81_M_3dcb59e1f393.json",
+      "sha256": "d306c307b61f4a26cae79801a1387b181c53060debb6dd60cba221b4450825bf"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N18G61_v0.9_uniform_9d88a80e7736.json",
+      "sha256": "2c34850b2bd2c159fe259eb2ea8d496ec4110ec7d0346377aeeaef3399d94eba"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N18G61_v1_normal_69e2b28eea30.json",
+      "sha256": "d9e6e09e3af26dee77d3669a1850c61dd5ec87b57a26405f39801319ac058387"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G37_v0.79_K_126278978764.json",
+      "sha256": "a96b1c863674aa488da0e2792349b8fb53c24e38bc5c71ad28d3728e5e1bc207"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G37_v0.81_M_6d04e24afceb.json",
+      "sha256": "674a7bc4c6ec7008ca2fd3aa2b776f4bdebf214a8603fcd7d1788ee6bd226d0a"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G37_v0.9_uniform_4ed2222aa278.json",
+      "sha256": "f886cdb72724670e785397bf457cbec2393b8a87275234283664cd3adc3da5fa"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G37_v1_normal_d88c0eef80e7.json",
+      "sha256": "2ccb25e9d04e543883160a2197151da7bb8f8dc77f62bfa1b112d460fe04613d"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G61_v0.79_K_8a8acca4405c.json",
+      "sha256": "081ae6f419d94d3304992a4021935cc46a0c8fc86c63cb581280d2d42b78f449"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G61_v0.8_M_ae08f857a2b6.json",
+      "sha256": "f6afc94d8593e3ad28907bd900f4f4a5ccbc9118dfa5613ab72f38dc0fe34d76"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G61_v0.9_uniform_205b0d47b86f.json",
+      "sha256": "b0c285950b305bd0bedca30262fd5475b1d763a5aefcb4bac61079f4eb74df72"
+    },
+    {
+      "path": "Factorized_kernel_20261127/checks/f2_results/fk2_N30G61_v1_normal_eb7531f6a2a7.json",
+      "sha256": "cb601218faf2c1c33dd2201392c7a673aaf4ccd1665937076bec75f3bf3950dd"
+    },
+    {
+      "path": "Factorized_kernel_20261127/fig4/data/fk_ss_N60/info.json",
+      "sha256": "535f48ea90da4222b3cf544559f3b5ad804ab51e4f3ae0c862368c1aa0c45f9e"
+    },
+    {
+      "path": "Factorized_kernel_20261127/fig4/data/fk_dwc_N60/info.json",
+      "sha256": "6a44f629cc2f5c48e77e74e643666c58c8d1f4a08224d06383a1c3b8a38a1cd7"
+    }
+  ]
+}

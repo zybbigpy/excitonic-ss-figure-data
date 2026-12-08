@@ -1,0 +1,55 @@
+{
+ "parameters": {
+  "lbd": 1.5,
+  "nu": 0.79,
+  "npw": 37,
+  "rs": 20.0,
+  "bilayer": true,
+  "quadrature_order": 6,
+  "distance_a": 0.365,
+  "exchange_zero": false,
+  "exchange_backend": "fft",
+  "pair_split": 0.5,
+  "gate_a0": 400.0,
+  "mass_h_over_e": 0.5,
+  "mesh": 60,
+  "exchange_quadrature": "hex_cell",
+  "gate_geometry": "factorized",
+  "pair_qx": 0.0,
+  "pair_qy": 0.0
+ },
+ "source": "fk_symmetric_c3_m60",
+ "mesh": 60,
+ "state_sha256": "d9c7964545326ac0b98ed7729be559e3c6afd1c60fc6009f0ca40e71f7264d78",
+ "band": "lowest electron (lambda-jellium) band (nb1); lowest two (nb2)",
+ "direct_gap_band0_band1_mRy": 13.685021466678437,
+ "gap_min_at_grid": [
+  0,
+  0
+ ],
+ "gap_at_gamma_mRy": 13.685021466678437,
+ "nb1": {
+  "trg_range": [
+   0.13223304449134232,
+   49.64794217407501
+  ],
+  "quantum_weight_BZ": 1.3760741143746884,
+  "min_det_g": 0.004370258737868214,
+  "min_link_singular_value": 0.9358959186703438,
+  "c3_relative": 1.9300568172477844e-14,
+  "trg_minus_absomega_min": -0.11932560836108053,
+  "frac_triangles_trg_lt_absomega": 0.0008333333333333334,
+  "berry_flux_abs_over_2pi": 0.7334881157850249
+ },
+ "nb2": {
+  "trg_range": [
+   0.3986084916543201,
+   5.853266836024064
+  ],
+  "quantum_weight_BZ": 2.907216966640055,
+  "min_det_g": 0.020525804288138563,
+  "min_link_singular_value": 0.9935120628887304,
+  "c3_relative": 2.3356677062958986e-13
+ },
+ "convention": "g_ab from -ln|det M|^2 on the three triangle edges; columns g_xx, g_xy, g_yy; bvec^-2 Model units (same as Omega); quantum_weight = sum_tri Tr g * area / 2pi"
+}
