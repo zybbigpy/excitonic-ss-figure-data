@@ -90,7 +90,7 @@ def plot(states):
                 ax.set_xlabel(r'$\rho_x/a$', labelpad=1)
             if col == 0:
                 ax.set_ylabel(r'$\rho_y/a$', labelpad=0)
-                ax.text(.04, .965, r'SS($K$)' if row == 0 else r'EC($p$)',
+                ax.text(.04, .965, r'SS($K$)' if row == 0 else r'EC($c$)',
                         transform=ax.transAxes, ha='left', va='top',
                         color=PURPLE if row == 0 else BLUE, fontsize=7)
                 ax.text(.965, .965, rf'$\lambda={st.lbd:g}$',
